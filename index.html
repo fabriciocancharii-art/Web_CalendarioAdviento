@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un diciembre especial | Todas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-decoration" id="snow"></div>
+
+    <!-- PANTALLA DE BIENVENIDA -->
+    <section class="welcome-screen" id="welcomeScreen">
+
+        <div class="welcome-lights"></div>
+
+        <div class="welcome-content">
+
+            <div class="top-label">
+                ✦ 1 AL 24 DE DICIEMBRE ✦
+            </div>
+
+            <h1>
+                Hola, <span>a Todas</span>.
+                <br>
+                Tengo algo
+                <em>especial</em>
+                para ti.
+            </h1>
+
+            <div class="welcome-door-container">
+                <div class="door-glow"></div>
+
+                <div class="door-frame">
+                    <div class="door">
+                        <div class="door-wreath">❀</div>
+                        <div class="door-message">¡Bienvenida!</div>
+                        <div class="door-knob"></div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="welcome-subtitle">
+                He preparado algo para hacer especial tu diciembre.
+            </p>
+
+            <button class="main-button" id="enterButton" type="button">
+                Abrir mi calendario
+                <span>→</span>
+            </button>
+
+            <div class="bottom-decoration">♡</div>
+
+        </div>
+    </section>
+
+
+    <!-- CALENDARIO PRINCIPAL -->
+    <main class="calendar-screen hidden" id="calendarScreen">
+
+        <header class="calendar-header">
+
+            <div class="header-label">
+                ✦ DICIEMBRE ✦
+            </div>
+
+            <h2>Calendario de Adviento</h2>
+
+            <div class="gold-line">
+                <span>♡</span>
+            </div>
+
+            <p class="header-message">
+                24 días, 24 pequeñas sorpresas preparadas para ti.
+            </p>
+
+            <div class="progress-area">
+                <div class="progress-text">
+                    <span>Tu diciembre especial</span>
+                    <span id="progressText">0 / 24 regalos</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+        </header>
+
+        <section class="calendar-grid" id="calendarGrid">
+            <!-- Los 24 regalos se generan con JavaScript -->
+        </section>
+
+        <footer class="calendar-footer">
+            <div class="footer-heart">♡</div>
+            <p>Un pequeño detalle para alguien especial.</p>
+            <span>Hecho con cariño ✨</span>
+        </footer>
+
+    </main>
+
+
+    <!-- VENTANA DE REGALO -->
+    <div class="modal-overlay" id="giftModal">
+
+        <button class="close-button" id="closeModal" type="button">×</button>
+
+        <div class="gift-envelope">
+
+            <div class="letter-card">
+
+                <div class="letter-decoration">✿</div>
+
+                <div class="letter-day" id="giftDay">
+                    7 DE DICIEMBRE
+                </div>
+
+                <div class="letter-icon" id="giftIcon">🎁</div>
+
+                <h2 id="giftTitle">
+                    Válido por un desayuno
+                </h2>
+
+                <div class="letter-divider">
+                    <span>♡</span>
+                </div>
+
+                <p class="gift-description" id="giftDescription">
+                    Una mañana bonita para empezar el día juntos.
+                </p>
+
+                <div class="letter-signature">
+                    Con mucho cariño ♡
+                </div>
+
+                <div class="letter-decoration bottom-flower">✿</div>
+
+            </div>
+
+            <div class="envelope-front">
+                <div class="envelope-seal">T</div>
+            </div>
+
+        </div>
+
+        <button class="return-button" id="returnButton" type="button">
+            ← Volver al calendario
+        </button>
+
+    </div>
+
+
+    <!-- MUSICA DE FONDO -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="audio/Santa.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="javascrip.js"></script>
+
+</body>
+</html>
